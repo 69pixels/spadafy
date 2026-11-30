@@ -40,12 +40,14 @@
     infra: { title: 'VDI Infrastructure', img: 'assets/services/card-infra.jpg' },
     sso: { title: 'Healthcare SSO and Authentication', img: 'assets/services/card-sso.jpg' },
     cloud: { title: 'Hybrid Cloud & Infrastructure Modernization', img: 'assets/services/hero.jpg' },
+    igel: { title: 'IGEL Endpoint Solutions', img: 'assets/services/card-igel.jpg' },
+    nerdio: { title: 'Nerdio Solutions', img: 'assets/services/card-nerdio.jpg' },
     vendors: { title: 'Vendor Partners', img: 'assets/img/hero.jpg' }
   };
   /* each item opens its own page; the preview photo is that page's hero */
   const GROUPS = [
     ['Core VDI', [['managed', 'VDI Managed Services', 'vdi-managed-services.html'], ['infra', 'VDI Infrastructure', 'vdi-infrastructure.html']]],
-    ['Beyond VDI', [['sso', 'Healthcare SSO and Authentication', 'healthcare-sso.html'], ['cloud', 'Hybrid Cloud &amp; Infrastructure Modernization', 'hybrid-cloud.html'], ['vendors', 'Vendor Partners', 'vendor-partners.html']]]
+    ['Beyond VDI', [['sso', 'Healthcare SSO and Authentication', 'healthcare-sso.html'], ['cloud', 'Hybrid Cloud &amp; Infrastructure Modernization', 'hybrid-cloud.html'], ['igel', 'IGEL Endpoint Solutions', 'igel-endpoint-solutions.html'], ['nerdio', 'Nerdio Solutions', 'nerdio-solutions.html'], ['vendors', 'Vendor Partners', 'vendor-partners.html']]]
   ];
   /* no profile or terms URLs yet: href "#" does nothing until they are filled in */
   const SOCIALS = [['LinkedIn', '#'], ['X / Twitter', '#'], ['Youtube', '#']];
