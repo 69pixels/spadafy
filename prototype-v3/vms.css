@@ -67,6 +67,7 @@
 /* ---------- Choose your service model (1660:396) ---------- */
 .v-models { display: flex; flex-direction: column; align-items: flex-end; gap: calc(40 * var(--u)); }
 .v-models .v-head { align-self: flex-start; }
+.v-back :where(.v-head) { width: calc(960 * var(--u)); }   /* :where keeps the phone rule in charge */
 .cmp { display: flex; align-items: flex-end; width: 100%; margin-top: calc(24 * var(--u)); }
 .cmp-labels { flex: 0 0 calc(441 * var(--u)); padding-bottom: calc(40 * var(--u)); }
 .cmp-labels p { padding-right: calc(48 * var(--u)); }
@@ -234,7 +235,7 @@
 .v-contact { display: flex; gap: var(--gap); height: calc(760 * var(--u)); }
 .ct-left { flex: 1; min-width: 0; padding: calc(80 * var(--u)); display: flex; flex-direction: column; justify-content: space-between; }
 .ct-left .v-head { width: auto; }
-.ct-left .h2 { width: calc(725 * var(--u)); }
+.ct-left .h2 { width: calc(790 * var(--u)); }
 .ct-left .v-head p { width: calc(557 * var(--u)); }
 .ct-points { display: flex; gap: calc(40 * var(--u)); }
 .ct-points li { flex: 1 1 0; display: flex; flex-direction: column; gap: calc(16 * var(--u)); }
