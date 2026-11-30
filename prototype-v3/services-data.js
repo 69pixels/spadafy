@@ -20,7 +20,7 @@ window.SERVICE_TABS = [
     cards: [
       { title: 'Healthcare SSO and Authentication', text: 'Fast, secure clinician sign-in with Imprivata', img: 'assets/services/card-sso.jpg', href: 'healthcare-sso.html' },
       { title: 'Hybrid Cloud & Infrastructure Modernization', text: 'Data center, cloud, migration, backup and recovery', img: 'assets/services/hero.jpg', href: 'hybrid-cloud.html' },
-      { title: 'IGEL Endpoint Solution', text: 'Manage user devices centrally and reuse existing hardware', img: 'assets/services/card-igel.jpg', href: 'igel-endpoint-solutions.html' },
+      { title: 'IGEL Endpoint Solutions', text: 'Manage user devices centrally and reuse existing hardware', img: 'assets/services/card-igel.jpg', href: 'igel-endpoint-solutions.html' },
       { title: 'Nerdio Solutions', text: 'Automate Azure Virtual Desktop, Windows 365 and Intune, control cloud costs', img: 'assets/services/card-nerdio.jpg', href: 'nerdio-solutions.html' }
     ]
   }

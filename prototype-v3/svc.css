@@ -116,7 +116,9 @@
 .sv-shift-card { display: flex; flex-direction: column; gap: calc(24 * var(--u)); padding: calc(40 * var(--u)); border-radius: calc(40 * var(--u)); background: var(--soft-60); }
 .sv-shift-card h3 { margin: 0; font-family: var(--f-body); font-size: calc(32 * var(--u)); line-height: calc(40 * var(--u)); letter-spacing: calc(-.64 * var(--u)); font-weight: 500; color: var(--charcoal); }
 .sv-shift-card p { font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); font-weight: 500; color: var(--charcoal-60); }
+.sv-shift-card h3 + p { margin-top: calc(-12 * var(--u)); } /* half of the card gap */
 .sv-shift-chips { display: flex; flex-wrap: wrap; gap: calc(8 * var(--u)); }
+.sv-shift-card .sv-shift-chips { margin-top: auto; } /* tags sit at the foot of the card */
 .sv-shift-chips li { display: inline-flex; align-items: center; padding: calc(8 * var(--u)) calc(12 * var(--u)); border-radius: 999px; background: var(--white);
   font-size: calc(20 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.2 * var(--u)); font-weight: 500; color: var(--charcoal); white-space: nowrap; }
 .sv-shift-notes { display: flex; justify-content: center; gap: calc(40 * var(--u)); }
@@ -124,17 +126,17 @@
 .sv-shift-notes img { flex: none; width: calc(24 * var(--u)); height: calc(24 * var(--u)); }
 
 /* the layered diagrams (Figma 2585:1039 / 2585:1042): a dark block, grey cards, the hub card in pink.
-   Each card: icon and title at the top, one-line tags in the middle, the layer label at the foot. */
+   Each card: the icon at the top, under it the layer label with the title; one-line tags at the foot. */
 .sv-arch { background: var(--charcoal); color: var(--white); }
 .sv-arch .h2 { color: var(--white); font-size: calc(60 * var(--u)); line-height: calc(64 * var(--u)); }
 .sv-layers { grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); align-items: stretch; }
-.sv-arch .sv-layer { min-height: calc(416 * var(--u)); justify-content: space-between; gap: calc(32 * var(--u)); border-radius: calc(32 * var(--u)); background: #3e3e3e; }
-.sv-layer-top { display: flex; flex-direction: column; align-items: flex-start; gap: calc(11 * var(--u)); }
-.sv-layer-ic { flex: none; width: calc(48 * var(--u)); height: calc(48 * var(--u)); background: var(--orange);
+.sv-arch .sv-layer { min-height: calc(480 * var(--u)); gap: calc(32 * var(--u)); border-radius: calc(32 * var(--u)); background: #3e3e3e; }
+.sv-layer-title { display: flex; flex-direction: column; gap: calc(8 * var(--u)); margin-top: calc(-12 * var(--u)); } /* icon to label: 32 gap - 12 */
+.sv-layer-ic { flex: none; align-self: flex-start; width: calc(48 * var(--u)); height: calc(48 * var(--u)); background: var(--orange);
   -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat; }
 .sv-arch .sv-layer h3 { color: var(--white); }
 .sv-arch .sv-layer .sv-shift-chips li { white-space: nowrap; background: var(--charcoal); color: var(--white); }
-.sv-layer .k { font-size: calc(20 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.2 * var(--u)); font-weight: 500; color: var(--white); }
+.sv-layer .k { font-size: calc(20 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.2 * var(--u)); font-weight: 500; color: var(--soft-60); }
 .sv-arch .sv-layer.hub { background: var(--pink); }
 .sv-arch .sv-layer.hub h3 { color: var(--soft); }
 .sv-layer.hub .sv-layer-ic { background: var(--white); }
@@ -147,7 +149,7 @@
 .sv-tbl thead th { padding-top: calc(28 * var(--u)); padding-bottom: calc(20 * var(--u)); font-size: calc(18 * var(--u)); line-height: calc(24 * var(--u)); font-weight: 500; }
 .sv-tbl td, .sv-tbl tbody th { font-size: calc(22 * var(--u)); line-height: calc(30 * var(--u)); letter-spacing: calc(-.22 * var(--u)); font-weight: 500; }
 .sv-tbl tbody tr { transition: background .3s; }
-/* key partnerships (Figma 2545:1262): a soft grey table, dark logos, tinted service pills */
+/* key partnerships (Figma 2545:1262) and the shared base of the partner tables */
 .sv-partners { display: flex; flex-direction: column; gap: calc(64 * var(--u)); }
 .sv-ptbl-wrap { border-radius: calc(48 * var(--u)); background: var(--soft); padding-bottom: calc(20 * var(--u)); overflow: hidden; }
 .sv-ptbl, .sv-ptbl thead, .sv-ptbl tbody { display: block; }
@@ -157,11 +159,12 @@
 .sv-ptbl tbody tr { background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 80 * var(--u)) 1px no-repeat; padding-top: calc(24 * var(--u)); padding-bottom: calc(24 * var(--u)); }
 .sv-ptbl th, .sv-ptbl td { padding: 0; text-align: left; font-size: calc(20 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.2 * var(--u)); font-weight: 500; color: var(--charcoal); }
 .sv-ptbl thead th { color: var(--charcoal-60); }
-.sv-ptbl .lg { display: flex; flex-direction: column; align-items: flex-start; gap: calc(8 * var(--u)); }
-.sv-ptbl .lg { --ls: .864; }   /* marquee widths scaled so Omnissa lands at its Figma width (179 → 154.6) */
-.sv-ptbl .lg-b { display: flex; align-items: center; height: calc(48 * var(--u)); }   /* one optical line for every logo */
+/* logos: one colour; --w is set per logo so they all carry the same visual weight */
+.sv-ptbl .lg { --ls: 1; display: flex; flex-direction: column; align-items: flex-start; gap: calc(16 * var(--u)); }
+.sv-ptbl .lg-b { display: flex; align-items: center; height: calc(40 * var(--u)); }   /* centred on the first text line */
 .sv-ptbl .lg img { display: block; width: calc(var(--w) * var(--ls) * var(--u)); height: auto; max-width: 100%; filter: brightness(0); opacity: .82; }
-.sv-ptbl .lg img.dk { filter: none; opacity: 1; }
+.sv-ptbl .lg img.low { align-self: flex-end; margin-bottom: calc(-6 * var(--u)); }   /* IGEL: the letters sit low so the burst above them clears the divider */
+.sv-ptbl .lg-b + span { font-size: calc(16 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.16 * var(--u)); color: var(--charcoal-40); }
 .sv-ptbl td:last-child { display: flex; flex-direction: column; align-items: flex-start; gap: calc(16 * var(--u)); }
 /* partner directory (Figma 2551:1582): same grid, partners as white tags */
 .sv-dtags { display: flex; flex-wrap: wrap; gap: calc(10 * var(--u)); }
@@ -173,6 +176,17 @@
 .sv-plinks a.g { background: #e4f5df; color: var(--green); }
 .sv-plinks a:hover, .sv-plinks a:focus-visible { background: var(--orange); color: var(--white); transform: translateY(calc(-2 * var(--u))); }
 .sv-plinks a.g:hover, .sv-plinks a.g:focus-visible { background: var(--green); color: var(--white); }
+/* key partnerships: logo on the left; technology, description and links in one stack; white, rows split by lines */
+.sv-partners .sv-ptbl-wrap { border-radius: 0; background: none; padding: 0; overflow: visible; }
+.sv-partners .sv-ptbl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* read by screen readers only */
+.sv-partners .sv-ptbl tbody tr { grid-template-columns: calc(380 * var(--u)) minmax(0, 1fr); grid-template-rows: auto 1fr; row-gap: calc(8 * var(--u)); padding: calc(32 * var(--u)) 0; background-size: 100% 1px; }
+.sv-partners .sv-ptbl tbody tr:first-child { background: none; }
+.sv-partners .sv-ptbl tbody tr:last-child { padding-bottom: 0; }
+.sv-partners .sv-ptbl th { grid-row: 1 / span 2; }
+.sv-partners .sv-ptbl td { grid-column: 2; }
+.sv-partners .sv-ptbl td:nth-child(2) { font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); color: var(--charcoal); }
+.sv-partners .sv-ptbl td:last-child { gap: calc(32 * var(--u)); }
+.sv-partners .sv-ptbl td p { max-width: calc(820 * var(--u)); color: var(--charcoal-60); }
 .sv-links { display: flex; flex-wrap: wrap; gap: var(--gap); margin-top: calc(16 * var(--u)); }
 .sv-links a {
   display: inline-flex; align-items: center; gap: calc(8 * var(--u)); padding: calc(8 * var(--u)) calc(14 * var(--u)); border-radius: 999px;
@@ -315,10 +329,14 @@
   .sv-ptbl tbody tr { background-size: calc(100% - 40 * var(--u)) 1px; }
   .sv-ptbl tbody tr:first-child { background: none; }
   .sv-ptbl th, .sv-ptbl td { font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u)); letter-spacing: calc(-.15 * var(--u)); }
-  .sv-ptbl .lg { flex-direction: row; flex-wrap: wrap; align-items: center; gap: calc(4 * var(--u)) calc(10 * var(--u)); }
-  .sv-ptbl .lg { --ls: .62; }
-  .sv-ptbl .lg-b { height: calc(34 * var(--u)); }
-  .sv-ptbl .lg span { font-size: calc(15 * var(--u)); color: var(--charcoal-60); }
+  .sv-ptbl .lg { --ls: .62; gap: calc(10 * var(--u)); }
+  .sv-ptbl .lg-b { height: calc(28 * var(--u)); }
+  .sv-ptbl .lg-b + span { font-size: calc(13 * var(--u)); line-height: calc(18 * var(--u)); letter-spacing: 0; }
+  .sv-partners .sv-ptbl tbody tr { padding: calc(24 * var(--u)) 0; }
+  .sv-partners .sv-ptbl tbody tr:last-child { padding-bottom: 0; }
+  .sv-partners .sv-ptbl th { margin-bottom: calc(8 * var(--u)); }
+  .sv-partners .sv-ptbl td:nth-child(2) { font-size: calc(18 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.18 * var(--u)); }
+  .sv-partners .sv-ptbl td:last-child { gap: calc(16 * var(--u)); }
   .sv-ptbl td:nth-child(2) { color: var(--charcoal-60); }
   .sv-ptbl td:last-child { gap: calc(12 * var(--u)); }
   .sv-plinks, .sv-dtags { gap: calc(6 * var(--u)); }
@@ -357,6 +375,7 @@
   .sv-shift-card { gap: calc(14 * var(--u)); padding: calc(20 * var(--u)); border-radius: calc(24 * var(--u)); }
   .sv-shift-card h3 { font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u)); letter-spacing: calc(-.22 * var(--u)); }
   .sv-shift-card p { font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u)); letter-spacing: 0; }
+  .sv-shift-card h3 + p { margin-top: calc(-7 * var(--u)); }
   .sv-shift-chips { gap: calc(6 * var(--u)); }
   .sv-shift-chips li { gap: calc(6 * var(--u)); padding: calc(6 * var(--u)) calc(10 * var(--u)); font-size: calc(13 * var(--u)); line-height: calc(18 * var(--u)); letter-spacing: 0; }
   .sv-shift-notes { flex-direction: column; gap: calc(14 * var(--u)); }
@@ -364,8 +383,8 @@
   .sv-layer-ic { width: calc(32 * var(--u)); height: calc(32 * var(--u)); }
   .sv-layer .k { font-size: calc(13 * var(--u)); line-height: calc(18 * var(--u)); }
   .sv-arch .h2 { font-size: calc(36 * var(--u)); line-height: calc(38 * var(--u)); }
-  .sv-arch .sv-layer { min-height: 0; gap: calc(20 * var(--u)); border-radius: calc(24 * var(--u)); }
-  .sv-layer-top { gap: calc(8 * var(--u)); }
+  .sv-arch .sv-layer { min-height: calc(280 * var(--u)); gap: calc(20 * var(--u)); border-radius: calc(24 * var(--u)); }
+  .sv-layer-title { gap: calc(4 * var(--u)); margin-top: calc(-8 * var(--u)); }
   .sv-shift-notes p { width: auto; gap: calc(10 * var(--u)); font-size: calc(14 * var(--u)); line-height: calc(20 * var(--u)); letter-spacing: 0; }
   .sv-shift-notes img { width: calc(18 * var(--u)); height: calc(18 * var(--u)); margin-top: calc(1 * var(--u)); }
 
