@@ -313,7 +313,7 @@
   display: flex; align-items: flex-start; justify-content: space-between; gap: calc(20 * var(--u));
   font-family: var(--f-display); font-weight: 700; font-size: calc(40 * var(--u)); line-height: 1; letter-spacing: calc(-.4 * var(--u)); font-feature-settings: "dlig" 1;
 }
-.sz-card h3 span { width: calc(var(--w, 206.12) * var(--u)); }
+.sz-card h3 span { width: calc(var(--w, 229) * var(--u)); }
 .sz-card h3 i { flex: none; display: grid; place-items: center; width: calc(72 * var(--u)); height: calc(72 * var(--u)); border-radius: 50%; background: var(--green); color: var(--white); font-style: normal; }
 .sz-cta { padding: calc(30 * var(--u)) calc(42 * var(--u)); font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); }
 
@@ -332,7 +332,8 @@
 .stk-2-img img { width: calc(166.74 * var(--u)); height: calc(218.53 * var(--u)); object-fit: cover; transform: rotate(-14.97deg); }
 
 /* ---------- Contact (1932:5049) ---------- */
-.svc .ct-left .h2, .svc .ct-left .v-head p { width: calc(705 * var(--u)); }
+.svc .ct-left .v-head p { width: calc(705 * var(--u)); }
+.svc .ct-left .h2 { width: calc(790 * var(--u)); }
 .svc .ct-points img { width: calc(48 * var(--u)); height: calc(48 * var(--u)); }
 .svc .send { font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); }
 .svc .send { height: calc(72 * var(--u)); }

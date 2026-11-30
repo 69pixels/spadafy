@@ -80,7 +80,7 @@
 .wy-d { display: flex; flex-direction: column; justify-content: space-between; }
 .wy-d-quote {
   font-family: var(--f-display); font-weight: 700; text-align: center;
-  font-size: calc(220 * var(--u)); line-height: calc(200 * var(--u)); letter-spacing: calc(-5 * var(--u)); white-space: nowrap;
+  font-size: calc(194 * var(--u)); line-height: calc(180 * var(--u)); letter-spacing: calc(-4.4 * var(--u)); white-space: nowrap;
 }
 .wy-d-cols { display: flex; gap: calc(80 * var(--u)); }
 .wy-d-cols p { flex: 1; }

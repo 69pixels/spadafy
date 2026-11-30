@@ -273,7 +273,7 @@
     }
     return best;
   };
-  const SM_SEEDS = [nearest(229, 16.6), nearest(2, 104.4)]; // top-right and bottom-left strokes from the storyboard
+  const SM_SEEDS = [nearest(215.2, 14.7), nearest(3, 97.3)]; // top-right and bottom-left strokes from the storyboard
   function setDash(els, len) {
     els.forEach((el, i) => {
       if (len < .05) { el.style.visibility = 'hidden'; return; }

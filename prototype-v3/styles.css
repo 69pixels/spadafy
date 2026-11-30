@@ -4,8 +4,8 @@
    Blocks: 8px page margin, 8px gap, 60px radius, each block has its own fill.
    ========================================================= */
 
-@font-face { font-family: "Review"; src: url("assets/fonts/ReviewCondensed-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Review"; src: url("assets/fonts/ReviewCondensed-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+/* one cut only (Black): the whole weight range maps to it, so the browser never fakes a bolder one */
+@font-face { font-family: "Gravity"; src: url("assets/fonts/ABCGravityCondensedTrial-Black.otf") format("opentype"); font-weight: 100 900; font-style: normal; font-display: swap; }
 /* Aeonik Pro Regular is not in the project — Medium stands in for 400. */
 @font-face { font-family: "Aeonik"; src: url("assets/fonts/AeonikPro-Medium.otf") format("opentype"); font-weight: 400 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Aeonik"; src: url("assets/fonts/AeonikPro-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
@@ -26,7 +26,7 @@
   --orange: #ff521d;
   --green: #0ab574;
 
-  --f-display: "Review", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-display: "Gravity", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
   --f-body: "Aeonik", "Helvetica Neue", Arial, sans-serif;
 
   --gap: calc(8 * var(--u));
@@ -279,7 +279,7 @@ html.is-loading, html.is-loading body { overflow: hidden; }
 .care-title { position: absolute; z-index: 2; left: 50%; top: 0; width: calc(1000 * var(--u)); text-align: center; color: var(--white); will-change: transform; }
 .care-caps { position: absolute; z-index: 2; left: calc(80 * var(--u)); bottom: calc(45 * var(--u)); width: calc(548 * var(--u)); height: calc(264 * var(--u)); will-change: transform, opacity; }
 .care-cap { position: absolute; left: 0; right: 0; bottom: 0; opacity: 0; }
-.cc-title { font-family: var(--f-display); font-weight: 700; font-size: calc(60 * var(--u)); line-height: calc(60 * var(--u)); color: var(--charcoal); }
+.cc-title { font-family: var(--f-display); font-weight: 700; font-size: calc(56 * var(--u)); line-height: calc(56 * var(--u)); color: var(--charcoal); }
 .cc-text { margin-top: calc(36 * var(--u)); max-width: 100%; width: calc(var(--w) * 1.5 * var(--u)); font-size: calc(30 * var(--u)); line-height: calc(36 * var(--u)); letter-spacing: calc(-.3 * var(--u)); color: var(--charcoal-40); font-weight: 500; }
 
 /* ---- Testimonials ---- */
@@ -314,7 +314,7 @@ html.is-loading, html.is-loading body { overflow: hidden; }
 .hc-cards { display: flex; align-items: stretch; gap: var(--gap); width: 100%; }
 .hc-cards li { flex: 1 1 0; min-width: 0; min-height: calc(352 * var(--u)); display: flex; flex-direction: column; justify-content: space-between; gap: calc(64 * var(--u)); padding: calc(40 * var(--u)); border-radius: calc(40 * var(--u)); background: var(--white); color: var(--charcoal); }
 .hc-cards h3 { display: flex; align-items: flex-start; justify-content: space-between; font-family: var(--f-display); font-weight: 700; font-size: calc(40 * var(--u)); line-height: calc(40 * var(--u)); letter-spacing: calc(-.4 * var(--u)); }
-.hc-t { width: calc(var(--w, 206.12) * var(--u)); }
+.hc-t { width: calc(var(--w, 229) * var(--u)); }
 .hc-n { flex: none; display: grid; place-items: center; width: calc(72 * var(--u)); height: calc(72 * var(--u)); border-radius: 50%; background: var(--green); color: var(--white); }
 .hc-cards p { font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); color: rgba(47,47,47,.8); font-weight: 500; }
 .hc-btn { display: flex; align-items: center; padding: calc(30 * var(--u)) calc(42 * var(--u)); border-radius: 999px; background: var(--charcoal); color: var(--white); font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); font-weight: 500; white-space: nowrap; transition: filter .2s; }
@@ -337,7 +337,7 @@ html.is-loading, html.is-loading body { overflow: hidden; }
 .contact { display: flex; gap: var(--gap); height: calc(760 * var(--u)); }
 .ct-left, .ct-form { background: var(--white); overflow: hidden; padding: calc(80 * var(--u)); }
 .ct-left { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; }
-.ct-head { display: flex; flex-direction: column; gap: calc(24 * var(--u)); width: calc(705 * var(--u)); }
+.ct-head { display: flex; flex-direction: column; gap: calc(24 * var(--u)); width: calc(790 * var(--u)); }
 .ct-head p { font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); color: rgba(47,47,47,.8); font-weight: 500; }
 .ct-points { display: flex; gap: calc(40 * var(--u)); }
 .ct-points li { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: calc(16 * var(--u)); }
