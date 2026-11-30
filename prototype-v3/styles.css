@@ -6,6 +6,9 @@
 
 /* one cut only (Black): the whole weight range maps to it, so the browser never fakes a bolder one */
 @font-face { font-family: "Gravity"; src: url("assets/fonts/ABCGravityCondensedTrial-Black.otf") format("opentype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+/* Gravity alternates, ss01–ss12 (a, j l t, r, t, Y, G, J, M, R, &, 1, square dots); not ss13, hairline punctuation.
+   Named for this family only, so the body font is untouched, and it adds to the rules that set "dlig". */
+@font-feature-values "Gravity" { @styleset { alternates: 1 2 3 4 5 6 7 8 9 10 11 12; } }
 /* Aeonik Pro Regular is not in the project — Medium stands in for 400. */
 @font-face { font-family: "Aeonik"; src: url("assets/fonts/AeonikPro-Medium.otf") format("opentype"); font-weight: 400 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Aeonik"; src: url("assets/fonts/AeonikPro-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
@@ -44,6 +47,7 @@ body {
   font-family: var(--f-body);
   font-weight: 400;
   font-feature-settings: "dlig" 1;
+  font-variant-alternates: styleset(alternates);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
