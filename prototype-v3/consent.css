@@ -53,10 +53,22 @@
 .ck-d-title { margin: 0; padding-right: calc(80 * var(--u)); font-family: var(--f-display); font-weight: 700; font-feature-settings: "dlig" 1; font-size: calc(64 * var(--u)); line-height: calc(60 * var(--u)); }
 .ck-d-text { margin: 0; font-size: calc(20 * var(--u)); line-height: calc(28 * var(--u)); font-weight: 500; color: rgba(47,47,47,.72); }
 .ck-cats { display: flex; flex-direction: column; border-radius: calc(32 * var(--u)); background: var(--soft); }
-.ck-cat { display: flex; align-items: center; justify-content: space-between; gap: calc(32 * var(--u)); padding: calc(24 * var(--u)) calc(28 * var(--u)); }
+.ck-cat { display: flex; flex-direction: column; gap: calc(12 * var(--u)); padding: calc(24 * var(--u)) calc(28 * var(--u)); }
+.ck-cat-row { display: flex; align-items: center; justify-content: space-between; gap: calc(32 * var(--u)); }
 .ck-cat + .ck-cat { border-top: 1px solid rgba(47,47,47,.08); }
 .ck-cat-t { margin: 0 0 calc(4 * var(--u)); font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u)); font-weight: 700; }
 .ck-cat-d { margin: 0; font-size: calc(18 * var(--u)); line-height: calc(26 * var(--u)); font-weight: 500; color: rgba(47,47,47,.64); }
+
+/* GPC / opt-out notes */
+.ck-gpc { margin: 0; padding: calc(10 * var(--u)) calc(16 * var(--u)); border-radius: calc(16 * var(--u)); background: rgba(31,155,92,.1); font-size: calc(16 * var(--u)); line-height: calc(22 * var(--u)); font-weight: 500; color: var(--charcoal); }
+.ck-cat .ck-gpc { margin-top: calc(10 * var(--u)); }
+
+/* the technologies behind each purpose */
+.ck-tech summary { cursor: pointer; font-size: calc(16 * var(--u)); line-height: calc(22 * var(--u)); font-weight: 500; color: var(--charcoal-60); text-decoration: underline; text-underline-offset: .2em; }
+.ck-tech summary:hover { color: var(--charcoal); }
+.ck-tech ul { margin: calc(10 * var(--u)) 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: calc(10 * var(--u)); }
+.ck-tech li { display: flex; flex-direction: column; padding: calc(12 * var(--u)) calc(16 * var(--u)); border-radius: calc(16 * var(--u)); background: var(--white); font-size: calc(15 * var(--u)); line-height: calc(21 * var(--u)); color: rgba(47,47,47,.7); font-weight: 500; }
+.ck-tech li b { color: var(--charcoal); font-weight: 700; word-break: break-word; }
 
 /* the switch: a real checkbox, styled */
 .ck-switch { position: relative; flex: none; display: flex; flex-direction: column; align-items: center; gap: calc(6 * var(--u)); cursor: pointer; }
@@ -93,7 +105,10 @@
   .ck-close { right: 16px; top: 16px; width: 44px; height: 44px; background-size: 20px; }
   .ck-d-title { font-size: 36px; line-height: 36px; padding-right: 56px; }
   .ck-d-text, .ck-cat-d { font-size: 15px; line-height: 22px; }
-  .ck-cat { padding: 16px; gap: 16px; }
+  .ck-cat { padding: 16px; gap: 10px; }
+  .ck-cat-row { gap: 16px; }
+  .ck-gpc, .ck-tech summary { font-size: 14px; line-height: 20px; }
+  .ck-tech li { font-size: 13px; line-height: 18px; padding: 10px 12px; }
   .ck-cat-t { font-size: 17px; line-height: 22px; }
   .ck-track { width: 48px; height: 28px; }
   .ck-track::after { left: 4px; top: 4px; width: 20px; height: 20px; }
