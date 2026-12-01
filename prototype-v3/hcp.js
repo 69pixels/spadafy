@@ -188,7 +188,7 @@
   /* ---------- forms ---------- */
   const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   const REQ = `<img src="${IMG}ic-req.svg" alt="">`;
-  const LEGAL = '<p class="hp-legal">By pressing send you agree with our <a href="#">Privacy Policy</a> and <a href="#">Terms of Use</a></p>';
+  const LEGAL = '<p class="hp-legal">We use your information to respond to your inquiry. Read our <a href="privacy-policy.html">Privacy Policy</a>. Please do not include patient information, passwords, or confidential client data.</p>';
   const opts = (name, list) => list.map(v => `<label class="hp-opt"><input type="radio" name="${name}" value="${v}"><span>${v}</span></label>`).join('');
   function formHTML(kind) {
     const f = (n, ph, extra = '') => `<label class="field"><span class="sr-only">${ph} (required)</span><input name="${n}" placeholder="${ph}" required ${extra}>${REQ}</label>`;

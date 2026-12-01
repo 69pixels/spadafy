@@ -49,9 +49,9 @@
     ['Core VDI', [['managed', 'VDI Managed Services', 'vdi-managed-services.html'], ['infra', 'VDI Infrastructure', 'vdi-infrastructure.html']]],
     ['Beyond VDI', [['sso', 'Healthcare SSO and Authentication', 'healthcare-sso.html'], ['cloud', 'Hybrid Cloud &amp; Infrastructure Modernization', 'hybrid-cloud.html'], ['igel', 'IGEL Endpoint Solutions', 'igel-endpoint-solutions.html'], ['nerdio', 'Nerdio Solutions', 'nerdio-solutions.html'], ['vendors', 'Vendor Partners', 'vendor-partners.html']]]
   ];
-  /* no profile or terms URLs yet: href "#" does nothing until they are filled in */
+  /* no profile URLs yet: href "#" does nothing until they are filled in */
   const SOCIALS = [['LinkedIn', '#'], ['X / Twitter', '#'], ['Youtube', '#']];
-  const FINE = [['Privacy Policy', 'privacy-policy.html', ''], ['Terms of Use', '#', ''], ['Cookies settings', 'privacy-policy.html#cookies', 'data-cookie-settings']];
+  const FINE = [['Privacy Policy', 'privacy-policy.html', ''], ['Terms of Use', 'terms-of-use.html', ''], ['Cookie Settings', 'privacy-policy.html#cookies', 'data-cookie-settings'], ['Do Not Sell or Share My Personal Information', 'privacy-policy.html#ads', 'data-ad-optout']];
 
   /* heart: three clicks change the line and the colour, the fourth releases the goats */
   const NOTES = [
@@ -105,7 +105,7 @@
           <div class="mf-hello">
             <div>
               <p class="mn-label">Say hello</p>
-              <a class="mf-mail" href="mailto:hello@spadafy.com">hello@spadafy.com</a>
+              <a class="mf-mail" href="mailto:info@spadafy.com">info@spadafy.com</a>
             </div>
             <address class="mf-address">8228 Fairway Dr NE<br>Seattle, WA 98115</address>
           </div>
