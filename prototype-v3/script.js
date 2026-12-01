@@ -256,7 +256,7 @@
      TESTIMONIALS — pagination
      ========================================================= */
   const TESTIMONIALS = [
-    { role: 'IT Director', org: 'Denver, CO based Health System', tags: ['Health Check', 'VDI Managed solution', 'IGEL UML'], quote: ['Spadafy helped us get a clear picture of what was really happening in our VDI environment.', 'Their team identified issues we had been chasing for months and gave us a practical roadmap to improve performance and stability.'] },
+    { role: 'IT Director', org: 'Denver, CO based Health System', tags: ['Health Check', 'VDI Managed solution', 'IGEL UMS'], quote: ['Spadafy helped us get a clear picture of what was really happening in our VDI environment.', 'Their team identified issues we had been chasing for months and gave us a practical roadmap to improve performance and stability.'] },
     { role: 'VP of Infrastructure', org: 'Pacific Northwest Regional Health Network', tags: ['VDI Infrastructure', 'VDI Managed Services'], quote: ['What stood out was that Spadafy didn’t just hand us a design and walk away.', 'They helped us architect the solution, implement it, and continue to support the environment as an extension of our internal team.'] },
     { role: 'Director of End User Computing', org: 'Midwest Multi-Hospital Health System', tags: ['Health Check', 'VDI Infrastructure'], quote: ['Spadafy understands the entire VDI stack, not just one product.', 'They were able to look across the desktop, applications, profiles, storage, and infrastructure to improve the overall user experience.'] }
   ];

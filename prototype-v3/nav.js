@@ -67,9 +67,9 @@
   const caret = '<span class="nav-caret" aria-hidden="true"></span>';
   header.innerHTML = `<div class="nav-pill">
     <a class="nav-logo" href="${cfg.home}" aria-label="Spadafy — home">
-      <span class="nav-word"><img src="${ICON}logo-full.svg" width="225.273" height="28" alt=""></span>
+      <span class="nav-word"><img src="${ICON}logo-full.svg" width="225.273" height="26.53" alt=""></span>
       <span class="nav-coin" aria-hidden="true"><span class="nav-coin-flip" data-face="s">
-        <span class="nav-coin-face nav-coin-front"><span class="nav-coin-s"><img src="${ICON}logo-full.svg" width="225.273" height="28" alt=""></span></span>
+        <span class="nav-coin-face nav-coin-front"><span class="nav-coin-s"><img src="${ICON}logo-full.svg" width="225.273" height="26.53" alt=""></span></span>
         <span class="nav-coin-face nav-coin-back"><img src="${ICON}goat-white.svg" alt=""></span>
       </span></span>
     </a>
@@ -117,7 +117,7 @@
         <p class="mf-about">Spadafy is your first and last VDI partner, helping you assess, design, run and support the digital workspace your people rely on. Behind the deep expertise are humans who listen first and keep things simple: big brains, no ego.</p>
       </div>
       <div class="mf-base">
-        <img class="mf-logo" src="${ICON}fn-logo.svg" width="258" height="32" alt="Spadafy">
+        <img class="mf-logo" src="${ICON}fn-logo.svg" width="258" height="30.38" alt="Spadafy">
         <div class="mf-line">
           <div class="mf-note"><p data-year></p><p data-now></p></div>
           <div class="mf-note mf-egg"><p data-note aria-live="polite">${NOTES[0][0]}</p><button class="mf-heart" type="button" aria-label="A little footnote"><span></span></button></div>

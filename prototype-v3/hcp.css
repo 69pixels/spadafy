@@ -111,14 +111,14 @@
 .hp-sheep img { flex: none; width: calc(478.7 * var(--u)); height: auto; transform: rotate(5.3deg) scale(.7); opacity: 0; transition: transform .9s var(--ease-out) .5s, opacity .5s .5s; }
 .hp-card.is-done .hp-sheep img { transform: rotate(5.3deg); opacity: 1; }
 .hp-done-text { position: relative; display: flex; flex-direction: column; gap: calc(32 * var(--u)); align-items: flex-start; }
-.hp-thanks { font-family: var(--f-display); font-weight: 700; font-size: calc(64 * var(--u)); line-height: calc(64 * var(--u)); color: var(--white); font-feature-settings: "dlig" 1; margin-bottom: calc(16 * var(--u)); }
+.hp-thanks { font-family: var(--f-display); font-weight: 700; font-size: calc(56 * var(--u)); line-height: calc(56 * var(--u)); color: var(--white); font-feature-settings: "dlig" 1; margin-bottom: calc(16 * var(--u)); }
 .hp-done-text p.hp-p20 { color: rgba(244,244,244,.8); }
 
 /* ---------- intro ---------- */
 .hp-scene { height: calc(var(--stage) + .8 * var(--vh)); }
 .hp-stage { position: sticky; top: var(--gap); height: var(--stage); overflow: hidden; }
 .hp-intro { background: var(--charcoal); color: var(--white); padding: calc(120 * var(--u)) calc(80 * var(--u)); }
-.hp-intro-in { width: calc(1156 * var(--u)); display: flex; flex-direction: column; gap: calc(24 * var(--u)); }
+.hp-intro-in { width: calc(1290 * var(--u)); display: flex; flex-direction: column; gap: calc(24 * var(--u)); }
 .hp-intro p.hp-p24 { color: rgba(244,244,244,.8); }
 
 /* ---------- break (green) ---------- */
@@ -151,7 +151,7 @@
 .hp-pk-img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease-out); }
 .hp-pk::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(0,0,0,.2); pointer-events: none; }
 .hp-pk:hover .hp-pk-img { transform: scale(1.04); }
-.hp-pk-title { padding: calc(40 * var(--u)); font-family: var(--f-display); font-weight: 700; font-size: calc(64 * var(--u)); line-height: calc(64 * var(--u)); font-feature-settings: "dlig" 1; }
+.hp-pk-title { padding: calc(40 * var(--u)); font-family: var(--f-display); font-weight: 700; font-size: calc(56 * var(--u)); line-height: calc(56 * var(--u)); font-feature-settings: "dlig" 1; }
 .hp-pk-info { position: relative; padding: calc(40 * var(--u)); }
 /* progressive blur behind the description */
 .hp-pk-info::before {
@@ -174,7 +174,7 @@
 /* ---------- people: photos recede into depth around the copy (canvas, drawn from JS) ---------- */
 .hp-people { position: relative; background: var(--white); height: var(--stage); overflow: hidden; display: grid; place-items: center; }
 .hp-field { position: absolute; left: 0; top: 0; display: block; width: 100%; height: 100%; }
-.hp-gal-text { position: relative; z-index: 40; width: calc(862 * var(--u)); display: flex; flex-direction: column; align-items: center; gap: calc(24 * var(--u)); text-align: center; pointer-events: none; }
+.hp-gal-text { position: relative; z-index: 40; width: calc(960 * var(--u)); display: flex; flex-direction: column; align-items: center; gap: calc(24 * var(--u)); text-align: center; pointer-events: none; }
 .hp-gal-text p.hp-p24 { color: rgba(47,47,47,.8); }
 
 /* ---------- CTA: opens into the form, then the form slides out to the right and the block turns into the green "all done" ---------- */

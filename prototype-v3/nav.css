@@ -13,19 +13,19 @@
 }
 /* whole logo → only the S: the window narrows over the same drawing, so the S never moves */
 .nav-logo { position: relative; display: block; align-self: center; height: calc(56 * var(--u)); margin-left: calc(19 * var(--u)); width: calc(225.273 * var(--u)); transition: width .65s var(--ease-io), margin-left .65s var(--ease-io); }
-.nav-logo img { display: block; width: calc(225.273 * var(--u)); height: calc(28 * var(--u)); max-width: none; }
-.nav-word { display: block; width: 100%; height: calc(28 * var(--u)); margin-top: calc(14 * var(--u)); overflow: hidden; }
-.nav.is-scrolled .nav-logo { width: calc(52.3633 * var(--u)); }
+.nav-logo img { display: block; width: calc(225.273 * var(--u)); height: calc(26.53 * var(--u)); max-width: none; }
+.nav-word { display: block; width: 100%; height: calc(26.53 * var(--u)); margin-top: calc(14.735 * var(--u)); overflow: hidden; }
+.nav.is-scrolled .nav-logo { width: calc(51.66 * var(--u)); }
 /* Between pages: the wordmark folds away (is-small), then the S turns over (is-coin) into the goat
    and back. The coin's S sits exactly where the logo's S was, so the swap cannot be seen. */
-.nav.is-small .nav-logo { width: calc(52.3633 * var(--u)); transition-duration: .45s; }
+.nav.is-small .nav-logo { width: calc(51.66 * var(--u)); transition-duration: .45s; }
 .nav.is-coin .nav-word { visibility: hidden; }
-.nav-coin { position: absolute; left: 0; top: 0; width: calc(52.3633 * var(--u)); height: calc(56 * var(--u)); perspective: calc(360 * var(--u)); visibility: hidden; }
+.nav-coin { position: absolute; left: 0; top: 0; width: calc(51.66 * var(--u)); height: calc(56 * var(--u)); perspective: calc(360 * var(--u)); visibility: hidden; }
 .nav.is-coin .nav-coin { visibility: visible; }
 .nav-coin-flip { position: absolute; inset: 0; }
 .nav-coin-face { position: absolute; inset: 0; display: none; place-items: center; }
 .nav-coin-flip[data-face="s"] .nav-coin-front, .nav-coin-flip[data-face="goat"] .nav-coin-back { display: grid; }
-.nav-coin-s { display: block; width: calc(52.3633 * var(--u)); height: calc(28 * var(--u)); overflow: hidden; }
+.nav-coin-s { display: block; width: calc(51.66 * var(--u)); height: calc(26.53 * var(--u)); overflow: hidden; }
 .nav-logo .nav-coin-back img { width: auto; height: calc(54 * var(--u)); }
 .nav.no-anim * { transition: none !important; }
 .nav-links { display: flex; gap: calc(4 * var(--u)); }
@@ -93,7 +93,7 @@ html.nav-leaving .menu-panel { opacity: 0; transition: opacity .45s ease; }
 .mf-about, .mf-note { font-size: calc(16 * var(--u)); line-height: calc(24 * var(--u)); letter-spacing: calc(-.16 * var(--u)); color: var(--soft-30); }
 .mf-about { width: calc(425 * var(--u)); }
 .mf-base { display: flex; flex-direction: column; gap: calc(16 * var(--u)); }
-.mf-logo { width: calc(258 * var(--u)); height: calc(32 * var(--u)); }
+.mf-logo { width: calc(258 * var(--u)); height: calc(30.38 * var(--u)); }
 .mf-line { display: flex; justify-content: space-between; align-items: center; height: calc(24 * var(--u)); }
 .mf-note { display: flex; align-items: center; gap: calc(24 * var(--u)); white-space: nowrap; }
 .mf-egg { gap: calc(8 * var(--u)); }

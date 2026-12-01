@@ -23,7 +23,7 @@
 .ab-hero .hero-fade { height: calc(256 * var(--u)); }
 .ab-hero-text { left: calc(80 * var(--u)); right: auto; bottom: calc(80 * var(--u)); display: flex; flex-direction: column; gap: calc(16 * var(--u)); }
 .ab-hero-text .ab-eyebrow { position: static; width: auto; color: var(--white); font-size: calc(24 * var(--u)); line-height: calc(32 * var(--u)); letter-spacing: calc(-.24 * var(--u)); }
-.ab-hero h1 { width: calc(1046 * var(--u)); }
+.ab-hero h1 { width: calc(1170 * var(--u)); }
 .ab-hero h1 { font-feature-settings: "dlig" 1; }
 
 /* ---------- Intro (2448:396): typographic statement + stats ---------- */
@@ -37,7 +37,7 @@
 .ab-intro-p { width: calc(584 * var(--u)); color: var(--charcoal); }
 .ab-stats { display: flex; gap: calc(64 * var(--u)); margin: 0; white-space: nowrap; }
 .ab-stat { display: flex; flex-direction: column; justify-content: space-between; height: calc(104 * var(--u)); }
-.ab-stat-w { width: calc(224 * var(--u)); }
+.ab-stat-w { width: calc(250 * var(--u)); }
 .ab-stat dt { font-family: var(--f-display); font-weight: 700; font-feature-settings: "dlig" 1; font-size: calc(64 * var(--u)); line-height: calc(64 * var(--u)); color: var(--charcoal); font-variant-numeric: tabular-nums; }
 .cnt { display: inline-grid; }
 .cnt > * { grid-area: 1 / 1; }
@@ -217,10 +217,10 @@
 .mo-label { position: absolute; left: 50%; top: calc(80 * var(--u)); transform: translateX(-50%); white-space: nowrap; }
 /* the opening copy along the bottom: title left, story right; it lifts and blurs away as the scene starts */
 .mo-intro {
-  position: absolute; left: calc(80 * var(--u)); bottom: calc(80 * var(--u)); display: flex; align-items: center; gap: calc(209 * var(--u)); pointer-events: none;
+  position: absolute; left: calc(80 * var(--u)); bottom: calc(80 * var(--u)); display: flex; align-items: center; gap: calc(115 * var(--u)); pointer-events: none;
 }
 .mo-in { width: calc(776 * var(--u)); will-change: opacity, transform, filter; }
-.mo-intro .h2 { font-feature-settings: "dlig" 1; }
+.mo-intro .h2 { width: calc(870 * var(--u)); font-feature-settings: "dlig" 1; }
 /* the words: each one is blurred in JS, the goo filter thresholds the alpha so they melt into each other */
 .mo-words {
   position: relative; width: 100%; height: calc(168 * var(--u)); filter: url(#mo-goo);
@@ -232,11 +232,10 @@
   white-space: nowrap; user-select: none; will-change: filter, opacity, transform; text-transform: uppercase;
 }
 .mo-ast { align-self: flex-start; position: relative; top: -.19em; margin-left: calc(-8 * var(--u)); font-family: var(--f-body); font-weight: 500; font-feature-settings: normal; letter-spacing: 0; font-size: .825em; line-height: 1; color: var(--pink); }
-/* the S from Figma (203 × 135, orange), sized to the caps' height and sitting on the text baseline */
+/* the S mark in orange, as tall as the caps (Gravity: 0.7em) and sitting on the text baseline */
 .mo-s {
-  /* the artwork's ink spans y 7–110 of its 135 viewBox: the box is cropped to the ink (203 × 103) */
-  display: block; flex: none; height: .75em; aspect-ratio: 203 / 103; margin-bottom: .1115em;
-  background: url(assets/icons/s-better.svg) 0 21.875% / 100% 131.068% no-repeat;
+  display: block; flex: none; height: .7em; aspect-ratio: 219 / 112; margin-bottom: .07em;
+  background: url(assets/icons/s-better.svg) center / contain no-repeat;
 }
 .mo-k {
   position: absolute; left: 50%; top: calc(50% + 164 * var(--u)); transform: translateX(-50%); white-space: nowrap;
